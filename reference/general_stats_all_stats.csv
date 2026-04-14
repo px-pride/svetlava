@@ -1,0 +1,233 @@
+None,Red stats are no longer in-game.,,,,,,,,
+Effective Weight,,,,,,,,,
+Knockback Adjustment,,Gravity Accel,,Hitstun Gravity Accel,,Air Friction,,Air Accel,
+Absa,1.1,Absa,0.3,Absa,0.45,Absa,0.04,Absa,0.4
+Clairen,1.0,Clairen,0.5,Clairen,0.5,Clairen,0.02,Clairen,0.35
+Elliana,0.9,Elliana,0.4,Elliana,0.45,Elliana,0.05,Elliana,0.4
+Etalus,0.9,Etalus,0.55,Etalus,0.5,Etalus,0.04,Etalus,0.3
+Forsburn,1.0,Forsburn,0.5,Forsburn,0.5,Forsburn,0.04,Forsburn,0.3
+Hodan,0.9,Hodan,0.6,Hodan,0.52,Hodan,0.04,Hodan,0.3
+Kragg,0.9,Kragg,0.6,Kragg,0.53,Kragg,0.04,Kragg,0.3
+Maypul,1.1,Maypul,0.5,Maypul,0.5,Maypul,0.06,Maypul,0.2
+Mollo,1.0,Mollo,0.5,Mollo,0.5,Mollo,0.02,Mollo,0.3
+Olympia,0.98,Olympia,0.65,Olympia,0.51,Olympia,0.05,Olympia,0.3
+Orcane,1.0,Orcane,0.5,Orcane,0.5,Orcane,0.07,Orcane,0.25
+Ori,1.15,Ori,0.5,Ori,0.5,Ori,0.03,Ori,0.3
+Pomme,1.1,Pomme,0.35,Pomme,0.45,Pomme,0.04,Pomme,0.3
+Ranno,1.05,Ranno,0.45,Ranno,0.5,Ranno,0.02,Ranno,0.3
+Shovel Knight,0.95,Shovel Knight,0.5,Shovel Knight,0.5,Shovel Knight,0.04,Shovel Knight,0.3
+Sylvanos,0.95,Sylvanos,0.6,Sylvanos,0.51,Sylvanos,0.06,Sylvanos,0.2
+Wrastor,1.2,Wrastor,0.3,Wrastor,0.45,Wrastor,0.05,Wrastor,0.36
+Zetterburn,1.0,Zetterburn,0.5,Zetterburn,0.5,Zetterburn,0.04,Zetterburn,0.3
+Max Fall Speed,,Fast Fall Speed,,,,,,,
+Absa,8.0,Absa,12.0,,,,,,
+Clairen,10.0,Clairen,13.0,,,,,,
+Elliana,9.0,Elliana,11.0,,,,,,
+Etalus,6.0,Etalus,15.0,,,,,,
+Forsburn,10.0,Forsburn,14.0,,,,,,
+Hodan,11.0,Hodan,16.0,,,,,,
+Kragg,11.0,Kragg,16.0,,,,,,
+Maypul,10.0,Maypul,15.0,,,,,,
+Mollo,10.0,Mollo,14.0,,,,,,
+Olympia,11.0,Olympia,16.0,,,,,,
+Orcane,9.0,Orcane,12.0,,,,,,
+Ori,10.0,Ori,15.0,,,,,,
+Pomme,8.0,Pomme,12.0,,,,,,
+Ranno,10.0,Ranno,13.0,,,,,,
+Shovel Knight,10.0,Shovel Knight,13.0,,,,,,
+Sylvanos,11.0,Sylvanos,16.0,,,,,,
+Wrastor,8.0,Wrastor,11.0,,,,,,
+Zetterburn,10.0,Zetterburn,14.0,,,,,,
+Movement,,,,,,,,,
+Ground Friction,,Dash Speed,,Initial Dash Speed,,Initial Dash Accel,,Initial Dash Time,
+Absa,0.63,Absa,6.25,Absa,4.0,Absa,1.0,Absa,8.0
+Clairen,0.4,Clairen,6.5,Clairen,7.5,Etalus,0.2,Clairen,16.0
+Elliana,0.65,Elliana,5.5,Elliana,5.5,Forsburn,1.0,Elliana,8.0
+Etalus,0.3,Etalus,5.0,Etalus,5.0,Kragg,1.0,Etalus,14.0
+Forsburn,0.4,Forsburn,6.0,Forsburn,7.0,Maypul,2.0,Forsburn,16.0
+Hodan,0.6,Hodan,6.0,Hodan,6.25,Orcane,1.0,Hodan,14.0
+Kragg,0.5,Kragg,5.75,Kragg,6.25,Ori,2.0,Kragg,12.0
+Maypul,1.0,Maypul,9.0,Maypul,9.0,Wrastor,1.0,Maypul,10.0
+Mollo,0.5,Mollo,6.5,Mollo,7.25,Zetterburn,1.5,Mollo,14.0
+Olympia,0.35,Olympia,5.3,Olympia,6.75,Clairen,-,Olympia,8.0
+Orcane,0.4,Orcane,7.0,Orcane,7.0,Elliana,-,Orcane,12.0
+Ori,0.7,Ori,7.0,Ori,8.0,Ranno,-,Ori,14.0
+Pomme,0.5,Pomme,6.25,Pomme,7.0,Shovel Knight,-,Pomme,14.0
+Ranno,0.7,Ranno,7.5,Ranno,7.5,Sylvanos,-,Ranno,8.0
+Shovel Knight,0.6,Shovel Knight,6.0,Shovel Knight,6.25,Mollo,-,Shovel Knight,10.0
+Sylvanos,0.8,Sylvanos,7.5,Sylvanos,8.0,Pomme,-,Sylvanos,10.0
+Wrastor,0.63,Wrastor,5.5,Wrastor,5.5,Olympia,-,Wrastor,16.0
+Zetterburn,0.5,Zetterburn,6.5,Zetterburn,7.0,Hodan,-,Zetterburn,14.0
+Dash Stop Time,,Dash Stop Friction,,Dash Turn Time,,Dash Turn Accel,,Walk Speed,
+Absa,4.0,Absa,2.0,Absa,10.0,Absa,1.5,Absa,3.0
+Clairen,6.0,Etalus,0.3,Clairen,10.0,Clairen,1.0,Clairen,4.25
+Elliana,6.0,Forsburn,2.0,Elliana,12.0,Elliana,1.0,Elliana,3.0
+Etalus,6.0,Kragg,2.0,Etalus,14.0,Etalus,0.25,Etalus,3.0
+Forsburn,4.0,Maypul,3.0,Forsburn,10.0,Forsburn,1.5,Forsburn,3.25
+Hodan,6.0,Orcane,1.0,Hodan,16.0,Hodan,0.65,Hodan,3.0
+Kragg,4.0,Ori,3.0,Kragg,10.0,Kragg,0.5,Kragg,3.0
+Maypul,6.0,Wrastor,2.0,Maypul,10.0,Maypul,2.0,Maypul,4.5
+Mollo,4.0,Zetterburn,1.2,Mollo,8.0,Mollo,2.0,Mollo,3.0
+Olympia,8.0,Clairen,-,Olympia,9.0,Olympia,1.0,Olympia,2.25
+Orcane,4.0,Elliana,-,Orcane,12.0,Orcane,1.5,Orcane,3.0
+Ori,6.0,Ranno,-,Ori,10.0,Ori,2.0,Ori,3.5
+Pomme,4.0,Shovel Knight,-,Pomme,10.0,Pomme,1.5,Pomme,3.25
+Ranno,4.0,Sylvanos,-,Ranno,8.0,Ranno,1.75,Ranno,4.0
+Shovel Knight,6.0,Mollo,-,Shovel Knight,18.0,Shovel Knight,0.5,Shovel Knight,3.25
+Sylvanos,4.0,Pomme,-,Sylvanos,10.0,Sylvanos,2.0,Sylvanos,4.5
+Wrastor,4.0,Olympia,-,Wrastor,10.0,Wrastor,1.5,Wrastor,3.0
+Zetterburn,4.0,Hodan,-,Zetterburn,10.0,Zetterburn,1.5,Zetterburn,3.25
+Walk Accel,,Walk Turn Time,,Waveland Time,,Waveland Friction,,,
+Absa,0.2,Absa,6.0,Absa,6.0,Absa,0.0,,
+Clairen,0.25,Clairen,6.0,Clairen,8.0,Clairen,0.13,,
+Elliana,0.2,Elliana,6.0,Elliana,8.0,Elliana,0.12,,
+Etalus,0.2,Etalus,6.0,Etalus,8.0,Etalus,0.0,,
+Forsburn,0.2,Forsburn,6.0,Forsburn,8.0,Forsburn,0.15,,
+Hodan,0.2,Hodan,6.0,Hodan,8.0,Hodan,0.12,,
+Kragg,0.25,Kragg,6.0,Kragg,8.0,Kragg,0.1,,
+Maypul,0.5,Maypul,6.0,Maypul,8.0,Maypul,0.06,,
+Mollo,0.2,Mollo,6.0,Mollo,9.0,Mollo,0.15,,
+Olympia,0.3,Olympia,9.0,Olympia,8.0,Olympia,0.07,,
+Orcane,0.2,Orcane,6.0,Orcane,12.0,Orcane,0.04,,
+Ori,0.5,Ori,6.0,Ori,8.0,Ori,0.06,,
+Pomme,0.2,Pomme,6.0,Pomme,6.0,Pomme,0.0,,
+Ranno,0.2,Ranno,6.0,Ranno,8.0,Ranno,0.11,,
+Shovel Knight,0.2,Shovel Knight,6.0,Shovel Knight,8.0,Shovel Knight,0.13,,
+Sylvanos,0.35,Sylvanos,6.0,Sylvanos,9.0,Sylvanos,0.15,,
+Wrastor,0.2,Wrastor,6.0,Wrastor,7.0,Wrastor,0.07,,
+Zetterburn,0.2,Zetterburn,6.0,Zetterburn,8.0,Zetterburn,0.12,,
+Aerial,,,,,,,,,
+Max Air Speed,,Max Double Jumps,,Jump Start Time,,Jump Speed,,Double Jump Speed,
+Absa,6.0,Absa,1.0,Absa,5.0,Absa,7.6,Absa,-1.0
+Clairen,4.0,Clairen,1.0,Clairen,5.0,Clairen,10.99,Clairen,10.0
+Elliana,6.0,Elliana,0.0,Elliana,5.0,Elliana,9.99,Elliana,6.0
+Etalus,4.0,Etalus,1.0,Etalus,5.0,Etalus,11.0,Etalus,11.5
+Forsburn,4.0,Forsburn,1.0,Forsburn,5.0,Forsburn,10.99,Forsburn,10.0
+Hodan,4.0,Hodan,1.0,Hodan,5.0,Hodan,11.5,Hodan,11.75
+Kragg,4.0,Kragg,1.0,Kragg,5.0,Kragg,12.0,Kragg,12.0
+Maypul,6.0,Maypul,1.0,Maypul,5.0,Maypul,10.5,Maypul,10.5
+Mollo,4.0,Mollo,2.0,Mollo,5.0,Mollo,10.0,Mollo,9.5
+Olympia,5.0,Olympia,1.0,Olympia,5.0,Olympia,12.45,Olympia,10.75
+Orcane,4.0,Orcane,1.0,Orcane,5.0,Orcane,9.5,Orcane,11.5
+Ori,7.0,Ori,1.0,Ori,5.0,Ori,10.5,Ori,10.5
+Pomme,5.5,Pomme,1.0,Pomme,5.0,Pomme,9.0,Pomme,8.0
+Ranno,3.0,Ranno,1.0,Ranno,5.0,Ranno,11.0,Ranno,11.5
+Shovel Knight,6.0,Shovel Knight,1.0,Shovel Knight,5.0,Shovel Knight,10.99,Shovel Knight,10.0
+Sylvanos,4.0,Sylvanos,1.0,Sylvanos,5.0,Sylvanos,12.0,Sylvanos,12.0
+Wrastor,5.0,Wrastor,3.0,Wrastor,5.0,Wrastor,7.6,Wrastor,8.0
+Zetterburn,4.0,Zetterburn,1.0,Zetterburn,5.0,Zetterburn,10.99,Zetterburn,10.0
+Short Hop Speed,,Max Jump Horizontal Speed,,Walljump Vertical Speed,,Walljump Horizontal Speed,,Air Dodge Startup Time,
+Absa,4.5,Absa,8.0,Absa,7.0,Absa,6.0,Absa,2.0
+Clairen,6.0,Clairen,6.0,Clairen,9.0,Clairen,5.0,Clairen,2.0
+Elliana,5.0,Elliana,8.0,Elliana,8.0,Elliana,7.0,Elliana,2.0
+Etalus,7.4,Etalus,6.0,Etalus,8.0,Etalus,7.0,Etalus,2.0
+Forsburn,6.0,Forsburn,6.0,Forsburn,8.0,Forsburn,7.0,Forsburn,2.0
+Hodan,7.4,Hodan,6.0,Hodan,9.0,Hodan,6.0,Hodan,2.0
+Kragg,7.4,Kragg,6.0,Kragg,8.0,Kragg,7.0,Kragg,2.0
+Maypul,5.5,Maypul,8.0,Maypul,10.0,Maypul,4.0,Maypul,2.0
+Mollo,7.0,Mollo,5.0,Mollo,8.0,Mollo,6.0,Mollo,2.0
+Olympia,7.0,Olympia,7.0,Olympia,9.0,Olympia,7.0,Olympia,2.0
+Orcane,6.0,Orcane,7.0,Orcane,8.0,Orcane,7.0,Orcane,2.0
+Ori,6.0,Ori,7.0,Ori,8.0,Ori,5.0,Ori,2.0
+Pomme,4.5,Pomme,8.0,Pomme,8.0,Pomme,5.0,Pomme,2.0
+Ranno,7.0,Ranno,4.0,Ranno,8.0,Ranno,7.0,Ranno,2.0
+Shovel Knight,6.0,Shovel Knight,7.0,Shovel Knight,9.0,Shovel Knight,5.0,Shovel Knight,2.0
+Sylvanos,7.4,Sylvanos,6.0,Sylvanos,9.0,Sylvanos,6.0,Sylvanos,2.0
+Wrastor,4.0,Wrastor,8.0,Wrastor,6.0,Wrastor,7.0,Wrastor,2.0
+Zetterburn,6.0,Zetterburn,6.0,Zetterburn,8.0,Zetterburn,7.0,Zetterburn,2.0
+Air Dodge Active Time,,Air Dodge Recovery Time,,Air Dodge Speed,,Prat Fall Accel,,Prat Land Time,
+Absa,12.0,Absa,12.0,Absa,8.0,Absa,0.4,Absa,16.0
+Clairen,12.0,Clairen,12.0,Clairen,7.5,Clairen,0.6,Clairen,10.0
+Elliana,12.0,Elliana,12.0,Elliana,8.0,Elliana,0.85,Elliana,20.0
+Etalus,12.0,Etalus,12.0,Etalus,7.5,Etalus,0.85,Etalus,6.0
+Forsburn,12.0,Forsburn,12.0,Forsburn,7.5,Forsburn,0.85,Forsburn,16.0
+Hodan,12.0,Hodan,12.0,Hodan,7.5,Hodan,0.7,Hodan,11.0
+Kragg,12.0,Kragg,12.0,Kragg,7.5,Kragg,0.5,Kragg,11.0
+Maypul,12.0,Maypul,12.0,Maypul,8.0,Maypul,0.85,Maypul,10.0
+Mollo,12.0,Mollo,12.0,Mollo,7.5,Mollo,1.0,Mollo,10.0
+Olympia,12.0,Olympia,12.0,Olympia,7.5,Olympia,0.85,Olympia,11.0
+Orcane,12.0,Orcane,12.0,Orcane,7.5,Orcane,0.8,Orcane,9.0
+Ori,12.0,Ori,12.0,Ori,8.0,Ori,0.4,Ori,10.0
+Pomme,12.0,Pomme,12.0,Pomme,7.5,Pomme,0.85,Pomme,16.0
+Ranno,12.0,Ranno,12.0,Ranno,8.0,Ranno,0.5,Ranno,8.0
+Shovel Knight,12.0,Shovel Knight,12.0,Shovel Knight,7.5,Shovel Knight,1.0,Shovel Knight,20.0
+Sylvanos,12.0,Sylvanos,12.0,Sylvanos,8.0,Sylvanos,1.5,Sylvanos,15.0
+Wrastor,12.0,Wrastor,12.0,Wrastor,7.5,Wrastor,0.4,Wrastor,24.0
+Zetterburn,12.0,Zetterburn,12.0,Zetterburn,7.5,Zetterburn,0.85,Zetterburn,3.0
+Land Time,,,,,,,,,
+Absa,4.0,,,,,,,,
+Clairen,4.0,,,,,,,,
+Elliana,6.0,,,,,,,,
+Etalus,6.0,,,,,,,,
+Forsburn,4.0,,,,,,,,
+Hodan,6.0,,,,,,,,
+Kragg,6.0,,,,,,,,
+Maypul,4.0,,,,,,,,
+Mollo,4.0,,,,,,,,
+Olympia,6.0,,,,,,,,
+Orcane,4.0,,,,,,,,
+Ori,4.0,,,,,,,,
+Pomme,4.0,,,,,,,,
+Ranno,4.0,,,,,,,,
+Shovel Knight,4.0,,,,,,,,
+Sylvanos,6.0,,,,,,,,
+Wrastor,4.0,,,,,,,,
+Zetterburn,4.0,,,,,,,,
+Miscellaneous Stats,,,,,,,,,
+Parry Startup Time,,Parry Active Time,,Parry Recovery Time,,Roll Speed,,Roll Startup Time,
+Absa,2.0,Absa,8.0,Absa,20.0,Absa,9.5,Absa,3.0
+Clairen,2.0,Clairen,8.0,Clairen,20.0,Clairen,9.0,Clairen,3.0
+Elliana,2.0,Elliana,8.0,Elliana,20.0,Elliana,9.0,Elliana,3.0
+Etalus,2.0,Etalus,8.0,Etalus,20.0,Etalus,9.0,Etalus,3.0
+Forsburn,2.0,Forsburn,8.0,Forsburn,20.0,Forsburn,9.0,Forsburn,3.0
+Hodan,2.0,Hodan,8.0,Hodan,20.0,Hodan,9.0,Hodan,3.0
+Kragg,2.0,Kragg,8.0,Kragg,20.0,Kragg,9.0,Kragg,3.0
+Maypul,2.0,Maypul,8.0,Maypul,20.0,Maypul,10.0,Maypul,3.0
+Mollo,2.0,Mollo,8.0,Mollo,20.0,Mollo,9.0,Mollo,3.0
+Olympia,2.0,Olympia,8.0,Olympia,20.0,Olympia,8.0,Olympia,3.0
+Orcane,2.0,Orcane,8.0,Orcane,20.0,Orcane,10.0,Orcane,3.0
+Ori,2.0,Ori,8.0,Ori,20.0,Ori,10.0,Ori,3.0
+Pomme,2.0,Pomme,8.0,Pomme,20.0,Pomme,7.0,Pomme,3.0
+Ranno,2.0,Ranno,8.0,Ranno,20.0,Ranno,10.0,Ranno,3.0
+Shovel Knight,2.0,Shovel Knight,8.0,Shovel Knight,20.0,Shovel Knight,9.0,Shovel Knight,3.0
+Sylvanos,2.0,Sylvanos,8.0,Sylvanos,20.0,Sylvanos,11.0,Sylvanos,3.0
+Wrastor,2.0,Wrastor,8.0,Wrastor,20.0,Wrastor,9.5,Wrastor,3.0
+Zetterburn,2.0,Zetterburn,8.0,Zetterburn,20.0,Zetterburn,9.0,Zetterburn,3.0
+Roll Active Time,,Roll Recovery Time,,Tech Active Time,,Tech Recovery Time,,Techroll Startup Time,
+Absa,14.0,Absa,12.0,Absa,14.0,Absa,4.0,Absa,8.0
+Clairen,14.0,Clairen,12.0,Clairen,14.0,Clairen,4.0,Clairen,8.0
+Elliana,14.0,Elliana,12.0,Elliana,14.0,Elliana,4.0,Elliana,8.0
+Etalus,14.0,Etalus,12.0,Etalus,14.0,Etalus,4.0,Etalus,8.0
+Forsburn,14.0,Forsburn,12.0,Forsburn,14.0,Forsburn,4.0,Forsburn,8.0
+Hodan,14.0,Hodan,12.0,Hodan,14.0,Hodan,4.0,Hodan,8.0
+Kragg,14.0,Kragg,12.0,Kragg,14.0,Kragg,4.0,Kragg,8.0
+Maypul,14.0,Maypul,12.0,Maypul,14.0,Maypul,4.0,Maypul,8.0
+Mollo,14.0,Mollo,12.0,Mollo,14.0,Mollo,4.0,Mollo,8.0
+Olympia,14.0,Olympia,12.0,Olympia,14.0,Olympia,4.0,Olympia,8.0
+Orcane,14.0,Orcane,12.0,Orcane,14.0,Orcane,4.0,Orcane,8.0
+Ori,14.0,Ori,12.0,Ori,14.0,Ori,4.0,Ori,8.0
+Pomme,14.0,Pomme,12.0,Pomme,14.0,Pomme,4.0,Pomme,8.0
+Ranno,14.0,Ranno,12.0,Ranno,14.0,Ranno,4.0,Ranno,8.0
+Shovel Knight,14.0,Shovel Knight,12.0,Shovel Knight,14.0,Shovel Knight,4.0,Shovel Knight,8.0
+Sylvanos,14.0,Sylvanos,12.0,Sylvanos,14.0,Sylvanos,4.0,Sylvanos,8.0
+Wrastor,14.0,Wrastor,12.0,Wrastor,14.0,Wrastor,4.0,Wrastor,8.0
+Zetterburn,14.0,Zetterburn,12.0,Zetterburn,14.0,Zetterburn,4.0,Zetterburn,8.0
+Techroll Active Time,,Techroll Recovery Time,,Techroll Speed,,,,,
+Absa,12.0,Absa,14.0,Absa,8.0,,,,
+Clairen,12.0,Clairen,14.0,Clairen,8.0,,,,
+Elliana,12.0,Elliana,14.0,Elliana,9.0,,,,
+Etalus,12.0,Etalus,14.0,Etalus,11.0,,,,
+Forsburn,12.0,Forsburn,14.0,Forsburn,9.0,,,,
+Hodan,12.0,Hodan,14.0,Hodan,10.0,,,,
+Kragg,12.0,Kragg,14.0,Kragg,10.0,,,,
+Maypul,12.0,Maypul,14.0,Maypul,8.0,,,,
+Mollo,12.0,Mollo,14.0,Mollo,9.0,,,,
+Olympia,12.0,Olympia,14.0,Olympia,10.0,,,,
+Orcane,12.0,Orcane,14.0,Orcane,9.0,,,,
+Ori,12.0,Ori,14.0,Ori,9.0,,,,
+Pomme,12.0,Pomme,14.0,Pomme,10.0,,,,
+Ranno,12.0,Ranno,14.0,Ranno,10.0,,,,
+Shovel Knight,12.0,Shovel Knight,14.0,Shovel Knight,9.0,,,,
+Sylvanos,12.0,Sylvanos,14.0,Sylvanos,11.0,,,,
+Wrastor,12.0,Wrastor,14.0,Wrastor,8.0,,,,
+Zetterburn,12.0,Zetterburn,14.0,Zetterburn,10.0,,,,

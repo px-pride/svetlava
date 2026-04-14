@@ -1,0 +1,27 @@
+# Build artifacts
+*.zip
+
+# Large reference archives (workshop character templates)
+reference/workshop/
+reference/workshop2/
+
+# Stray empty files (not project files)
+/HEAD
+/config
+/hooks
+/objects
+/refs
+
+# System/editor config (not project files)
+.bash_profile
+.bashrc
+.zshrc
+.zprofile
+.profile
+.gitconfig
+.gitmodules
+.ripgreprc
+.mcp.json
+.claude/
+.idea
+.vscode

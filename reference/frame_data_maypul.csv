@@ -1,0 +1,49 @@
+Maypul 2.1.5.3,,,,,,,,,,,,,,,,,,,,,,
+Ground Moves,Startup,Active Frames,Endlag (Hit),Endlag (Whiff),FAF (Whiff),Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,,,,
+Jab 1,"3 (Loop startup 23-25, 45-46...)","4-5 (Loop active 26-27, 48-49...)","14 (Cancellable into Jab 2 7-12 (Window 1), 13-14 (Window 2) and Tilts 7-14)",,20,3,361,4,0,2,1x,4,0,6,Y,"Force flinch value of 1. If you hit another character or object at any time during the jab loop, Maypul will be able to cancel into a turnaround tilt at any point in the loop afterwards. ",,,,,,
+Jab 2,"3 (12-14, Actual Startup, Loop startup 34-36, 56-58...)
+9-14 (Window 1)
+17 (Window 2)","4-5 (15-16, Loops into Jab 1, see notes. Loop active 37-38, 59-60...)","17 (Cancellable into Jab 1 7-10, Tilts 7-13)",,23 (34),3,361,5,0,1,1x,5,0,6,Y,"Jab 2 loops back into Jab 1. If you hit another character or object at any time during the jab loop, Maypul will be able to cancel into a turnaround tilt at any point in the loop afterwards. Jab 2 has varying startup depending on when the attack is input. The frames for Window 1 are 12-17 or frames 7-12 of Jab 1 endlag, with an input at any time in this window causing the attack to begin after 3 frames of startup. All remaining endlag frames (13-14) can be considered window 2, in which the 3 frames of startup will always occur after the remaining frames of endlag regardless of when the input was made. During window 2 the active frames will always begin on f23 on whiff, locking the 2nd hit from beginning until 18 frames after the last active hitbox.",,,,,,
+Dash Attack Hit 1,8,9-14 (Untechable),13,20,44,3,30,8,0,2,1x,7,10,0,Y,"Force flinch value of 2. Repositions characters during hitpause, scaling based on how late into the active frames it hits.",,,,,,
+Dash Attack Hit 2,,20-23,,,,5,70,9,40,1,1x,6,50,0,Y,,,,,,,
+Forward Tilt,4,5-8,11,17,26,8,361,6,50,1,1x,6,60,6,Y,,,,,,,
+Up Tilt,8,9-12,10,15,28,8,80,8,50,2,1x,6,50,6,Y,,,,,,,
+Down Tilt,4,5-7,10,15,23,7,70,7,35,1,1x,5.0,35.0,0.0,Y,,,,,,,
+Forward Strong,20,21-23,17,26,50,11,361,7,100,7,1x,8,70,0,Y,Wraps marked players. Starts a 3 frame lockout after wrap where the opponent can’t be wrapped again. ,,,,,,
+Up Strong Hit 1 (Whip),22,23-28,17,26,55,11,90,7.5,120,7,1x,8,70,0,Y,Wraps marked players. Starts a 3 frame lockout after wrap where the opponent can’t be wrapped again. ,,,,,,
+Up Strong Hit 2 (Whip Tip),,23-28,,,,11,90,6.5,110,5,1x,8,70,0,Y,Wraps marked players. Starts a 3 frame lockout after wrap where the opponent can’t be wrapped again. ,,,,,,
+Down Strong Hit 1,12,13-15,13,20,44,10,361,7,110,7,1x,8,70,0,Y,Wraps marked players. Starts a 3 frame lockout after wrap where the opponent can’t be wrapped again. ,,,,,,
+Down Strong Hit 2,,21-23,,,,10,361,7,110,7,1x,8,70,5,Y,Wraps marked players. Starts a 3 frame lockout after wrap where the opponent can’t be wrapped again. ,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+,Landing during the last 5 frames of an aerial will cause it to autocancel into the default landing lag state regardless of hit or whiff (4 frames),,,,,,,,,,,,,,,,,,,,,
+Aerial Moves,Startup,Active Frames,Endlag (Hit),Endlag (Whiff),FAF (Whiff),Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Landing Lag (Hit),Landing Lag (Whiff),Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,,
+Nair Hit 1,8,9-10,9,14,30,8,361,7,50,1,1x,4,6,7,45,6,Y,,,,,
+Nair Hit 2,,11-15,,,,4,361,5,30,1,1x,,,4,20,6,Y,,,,,
+Fair,12,13-15,14,21,37,8,-50,5.5,65,2,0.8x,6,9,5,20,0,Y,,,,,
+Bair Hit 1,6,7-8,8,12,28,4,90,5,25,2,1x,4,6,6,25,6,Y,,,,,
+Bair Hit 2,,13-15,,,,5.0,361.0,6.0,50.0,2.0,1x,,,6.0,25.0,5,Y,,,,,
+Up Air Hit 1-2,8,"9-10, 13-14",6,9,33,2,60,3,10 (20 after Tether),2/1,1x,4,6,5,0,4,Y,"ASDI modifier value of 1.2. Cancelling tether endlag into an Up Air will double the knockback scaling on hits 1 and 2, making it easier to DI Up to escape the third hit.",,,,
+Up Air Hit 3,,21-23,,,,5,90,7,70,2/1,1x,,,7,80,0,Y,,,,,
+Dair,"7 (Initial Startup)
+3 (Root Startup)",11-18,24,33,41,5,361,5,40,3,1x,4,6,6,0,0,Y,Extended parry stun. Interrupting Maypul before frame 8 will prevent the root from spawning.,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+Specials,Startup,Active Frames,Endlag,FAF,Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Cooldown,Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,,,,
+Neutral Special,6,7-,13,20,2,55,0,0,2,0.4x,20,6,0,0,Y,Applies Watcher's Mark.,,,,,,
+Forward Special,8,9-16 (Wall-Jump Cancellable 19-),"18 (Grounded Whiff)
+9 (Grounded Hit, Grounded Reverse Special Whiff, Airborne)","34 (Grounded Whiff)
+26 (Grounded Reverse Special Whiff)
+26 (Airborne, Prat-fall with 10 frames landing lag)",4,120,6,30,2,0.8x,,5,0,0,N,"Applies Watcher's Mark. Unique endlag values. Endlag is doubled on whiff if started either on the ground or within 32px of it, so long as the move was also not reversed and the endlag does not begin while airborne. Aerial forward special will travel further than grounded forward special. Snaps to the ledge within 20px.",,,,,,
+Down Special: Place Lily,"29 (Initial Startup)
+45 (Lily Startup)","75-554 (Lily lifetime, feeding Lily a seed resets her lifetime duration of 480 frames)","3 (Maypul)
+12 (Lily Despawn)",33,,,,,,,480 (Place Lily),,,,,"Interrupting Maypul during the Initial Startup period will prevent Lily from being succesfully planted. Feeding Lily with a seed will reset her duration, allowing her to be active for another 480 frames. Lily will spit an active seed up in the air upon eating it. If this seed does not collide with another character, object or platform it will then be swallowed by Lily again, resetting her duration a second time before disappearing. Maypul can begin planting Lily again during her despawn animation.",,,,,,
+Down Special: Lily's Bite,8 (3 if triggered by opponent in hitstun),"9 (4 if triggered by opponent in hitstun, wraps instead if opponent is in both hitstun and is marked)","42 (Lily Despawn time following hitpause, Maypul can place Lily again immediately during hitpause and endlag)",,8,361,6,30,3,0.9x,240 (Parry),5,0,3,Y,"Lily's attack startup is decreased if the character who triggered her is currently in hitstun. Lily will always start her attack 1 frame after detecting an opponent in her range, increasing her effective startup by 1. This is reflected in the animation for the attack beginning 1 frame after detecting the opponent. Maypul can place Lily again during Lily's despawn animation, as well as during the hitpause another character suffers from Lily's attack. Lily will be stunned upon being parried and will begin despawning on frame 229, taking 12 frames in total to despawn fully on frame 240. Maypul can plant Lily again when the despawn beings on frame 229. Lily will Wrap opponents that have an active Watchers Mark on them if they are in hitstun when Lily bites. If Bite is initiated by a character with Watcher's Mark but does not succesfully hit them, that character's Watcher's Mark will be removed. Players can also travel to wrapped players.",,,,,,
+Down Special: Aerial,13,14-21,11 (Cancellable into Forward Special 3-11),"33 (8 frames landing lag during active frames or 1st frame of endlag, 4 frames default landing lag during remaining endlag)",4,90,8,20,2,0.85x,,5,0,0,N,Applies Watcher's Mark. Holding down will allow down-special to travel through platforms.,,,,,,
+Up Special Hit 1,9,10,14,33 (Prat-fall if airborne with 10 frames landing lag),2,95,8,50,2,1x,,8,0,7,Y,"1 frame of extra hitpause on opponent. If you hit another character or object with hit 1 while standing on a platform you can input a fastfall to platform drop and cancel into a fully actionable state on the first frame after hitpause. On being parried, Maypul is unable to drop through platforms for a short period of time, extending a few frames into the prat-fall state.",,,,,,
+Up Special Hit 2,,11-18,,,8,90,8,100,1,1x,,8,80,6,Y,,,,,,,
+Up Special: Tether ,"9 (Initial Startup, Hold special on f9 to begin Tethering to nearest marked character)
+5 (Tether Startup)","Travel Time 15- (Projectile Invuln., Travel time scales with distance, tether direction and whether the marked character is in hitstun or not)",7 (See notes for situations where this can be cancelled),8 (Post-Travel Time),,,,,,,,,,,,"Tether's travel time scales with distance, the direction you travel to (Above, In Front, Behind) and whether the marked player is in hitstun or not. Tether travel time is 3 times faster when the marked player is in hitstun and a minimum 5 frames slower when they are not. If the marked player is not in hitstun at the beginning of tether you can only cancel the 7 frames of tether endlag with your special moves, except up-special. If the marked player was in hitstun upon starting tether and you tether to either sides these 7 frames can be cancelled with air-dodge, all aerials and all special moves except up-special. Tethering above a character in hitstun will still only allow you to cancel into specials. Cancelling tether endlag into Up Air will double the knockback scaling of the moves multi-hits. Maypul has the ability to tether to any character that has been wrapped as if they are marked and in hitstun.",,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+Wrap,,"Base Wrap Time = 34
+Wrap Scaling = 0.13
+Distance Scaling = 0.75x to 1x based on proximity to Maypul (close proximity results in reduced Wrap Time)",,,,,,,,,,,,,,"Maypul has the ability to tether to any character that has been wrapped as if they are marked and in hitstun. Wrap is calculated by the base time of 34 frames added by the multiplication of the characters percentage by 0.13. This total Wrap Time is then scaled by distance, with a reduced Wrap time of 0.75x when Maypul is near the opponent (scales to 1x by about half the screen).",,,,,,
+Wall Cling,,60 Frames Max,,,,,,,,,,,,,,,,,,,,

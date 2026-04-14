@@ -1,0 +1,88 @@
+ Ranno 2.1.5.3,,,,,,,,,,,,,,,,,,,,,
+Ground Moves,Startup,Active Frames,Endlag (Hit),Endlag (Whiff),FAF (Whiff),Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,,,
+Jab 1,4.0,5-6,"12 (Cancellable into Jab 2 5-10 (Window 1), 11-12 (Window 2) and Tilts 5-12)",,19.0,2.0,361.0,4.0,0.0,2.0,1x,4,0,6,Y,Force flinch value of 1,,,,,
+Jab 2,"4 (11-14, Actual Startup)
+8-13 (Window 1)
+16 (Window 2)",5-6 (15-16),"15 (Cancellable into Jab 2 6-13 (Window 1), 14-15 (Window 2) and Tilts 6-15)",,22 (32) ,2.0,361.0,4.0,0.0,1.0,1x,5,0,6,Y,"Jab 2 has varying startup depending on when the attack is input. The frames for Window 1 are 11-16 or frames 5-10 of Jab 1 endlag, with an input at any time in this window causing the attack to begin after 4 frames of startup. All remaining endlag frames (11-12) can be considered window 2, in which the 4 frames of startup will always occur after the remaining frames of endlag regardless of when the input was made. During window 2 the active frames will always begin on f23 on whiff, locking the 2nd hit from beginning until 17 frames after the last active hitbox.",,,,,
+Jab 3,"4 (22-25, Actual Startup)
+9-16 (Window 1)
+19 (Window 2)",5-6 (26-27),"15 (Cancellable into Rapid Jab 6-13 (Window 1), 14-15 (Window 2) and Tilts 6-15)",,22 (43),2.0,361.0,4.0,0.0,3.0,1x,8,50,6,Y,"Jab 3 has varying startup depending on when the attack is input. The frames for Window 1 are 22-29 or frames 6-13 of Jab 2 endlag, with an input at any time in this window causing the attack to begin after 4 frames of startup. All remaining endlag frames (14-15) can be considered window 2, in which the 4 frames of startup will always occur after the remaining frames of endlag regardless of when the input was made. During window 2 the active frames will always begin on f36 on whiff, locking the 3rd hit from beginning until 20 frames after the last active hitbox.",,,,,
+Rapid Jab,"4 (33-36, Actual Startup)
+9-16 (Window 1)
+19 (Window 2)","5-7, 11-13, 17-19, 23-25, 29-31, 35-37 (Minimum, hold attack to extend)
+(37-39, 43-45, 49-51, 55-57, 61-63, 67-69)",11 (Input attack 1-3 to extend Rapid Jab),,49 (81 Minimum),1.0,361.0,2.0,0.0,3.0,1x,4,0,0,Y,"Applies 1 poison stack per hit. Inputting attack anytime before the next possible active frame after the minimum rapid jab window (f73) will continue the rapid jab by a further 2 hits. It is possible to extend the attack like this indefinitely by tapping or holding attack. Rapid Jab has varying startup depending on when the attack is input. The frames for Window 1 are 33-40 or frames 6-13 of Jab 3 endlag, with an input at any time in this window causing the attack to begin after 4 frames of startup. All remaining endlag frames (14-15) can be considered window 2, in which the 4 frames of startup will always occur after the remaining frames of endlag regardless of when the input was made. During window 2 the active frames will always begin on f47 on whiff, locking the 4th hit from beginning until 20 frames after the last active hitbox.",,,,,
+Dash Attack,6.0,7-9,16,24,34.0,6.0,80.0,8.0,55.00000000000001,2.0,1x,7,25,0,Y,,,,,,
+Forward Tilt Hit 1,4.0,5-10 (Untechable),12.0,18,39.0,4,70.0,3.5,0.0,2.0,1x,5,20,6,Y,6 frames of extra hitpause on opponent.,,,,,
+Forward Tilt Hit 2,,15-20,,,,4,60,6.0,50.0,6,1x,5,20,6,Y,,,,,,
+Forward Tilt Hit 3 (Behind),,18-20,,,,4,135,6.0,40.0,2,1x,8,20,0,Y,,,,,,
+Up Tilt (Front),8.0,9-11,18,27,39.0,9,95,9.0,30.0,3,1x,7,10,0,Y,,,,,,
+Up Tilt (Inside),,9-11,,,,9,105,9,30.0,1,1x,8,10,0,Y,,,,,,
+Up Tilt (Above),,9-11,,,,9,105,9,30.0,7,1x,8,10,0,Y,,,,,,
+Down Tilt,4.0,5-8,15.0,23,32.0,7,90.0,6.0,35.0,1.0,1x,5,10,0,Y,,,,,,
+Forward Strong (Sweetspot),14.0,15-18,24,36,55.0,12,361.0,8.0,100.0,7.0,1x,10,70,0,Y,"Applies 2 poison stacks, 10 frames hit lockout.",,,,,
+Forward Strong (Sour),,15-16,,,,8,361.0,6.0,80.0,2.0,1x,8,60,0,Y,"Applies 2 poison stacks, 10 frames hit lockout.",,,,,
+Up Strong (Sweetspot),10.0,11-12,25.0,37.0,52.0,13,90.0,8.0,125.0,5.0,1x,10,75,6,Y,Applies 2 poison stacks,,,,,
+Up Strong (Early Sour),,11-12,,,,10,85.0,8,110,1.0,1x,8,70,6,Y,Applies 2 poison stacks,,,,,
+Up Strong (Late Sour),,13-14,,,,8,85.0,7,100,1.0,1x,7,60,6,Y,Applies 2 poison stacks,,,,,
+Down Strong (Ground Sweetspot),22.0,23-25,20,30,59.0,14.0,90,9,125.0,8,1x,15,100,6,Y,Applies 2 poison stacks,,,,,
+Down Strong (Ground Sour),,23-25,,,,11.0,80,7,125.0,4,1x,7,80,6,Y,Applies 2 poison stacks,,,,,
+Down Strong (Above/Late),,23-28,,,,10.0,75.0,7.0,110.00000000000001,2.0,1x,6,80,6,Y,Applies 2 poison stacks,,,,,
+,,,,,,,,,,,,,,,,,,,,,
+,Landing during the last 5 frames of an aerial will cause it to autocancel into the default landing lag state regardless of hit or whiff (4 frames),,,,,,,,,,,,,,,,,,,,
+Aerial Moves,Startup,Active Frames,Endlag (Hit),Endlag (Whiff),FAF (Whiff),Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Landing Lag (Hit),Landing Lag (Whiff),Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,
+Nair Hit 1,3.0,4-31,7.0,11,43.0,5.0,361.0,6-2 (Linear),60.0,1.0,1x,4.0,6.0,6.0,20.0,6.0,Y,,,,
+Nair Hit 2 (Bottom Leg),,4-29,,,,5,361,6-2 (Linear),60.0,1,1x,,,6.0,20.0,6.0,Y,,,,
+Fair,7.0,8-11,16.0,24.0,36,8,30.0,7.0,55.00000000000001,2.0,1x,6.0,9.0,7.0,40.0,0.0,Y,,,,
+Fair (Sourspot),,8-11,,,,7,45,7.0,55.00000000000001,3,1x,,,7.0,40.0,0.0,Y,,,,
+Fair (Spike),,8-9,,,,9,280.0,5.0,90.0,8.0,1x,,,10.0,25.0,0.0,Y,,,,
+"Bair (Sweetspot, Back Leg)",4.0,5-12,16.0,24.0,37,8,135,8-5 (Linear),75.0,8,1x,5.0,8.0,10.0,25.0,0.0,Y,,,,
+"Bair (Sour, Crotch)",,5-12,,,,6,361,5,40.0,2,1x,,,6.0,25.0,6.0,Y,,,,
+"Bair (Sour, Front Leg)",,5-12,,,,6,361,5,40.0,5,1x,,,6.0,25.0,6.0,Y,,,,
+Up Air Hit 1,4.0,5-8,14,21,40.0,4.0,82.0,2.0,0.0,2.0,1.3x,4.0,6.0,5.0,20.0,0.0,Y,,,,
+Up Air Hit 2,,13-18,,,,4.0,80.0,6.0,75.0,2.0,1x,,,5.0,20.0,0.0,Y,,,,
+Dair Hit 1,12.0,13-27,,21,49.0,3.0,70.0,5.0,0.0,2.0,1x,6.0,9.0,5.0,0.0,7.0,Y,The whiff landing lag value applies unless you hit a character or object with the last hit of Dair.,,,
+Dair Hit 2 (Hit 1 Must Connect),6.0,"7-8 (25-26 Minimum, 39-40 Maximum)",,,,3.0,70.0,5.0,0.0,3,1x,,,5.0,0.0,7.0,Y,,,,
+Dair Hit 3 (Hit 1 Must Connect),,"15-16 (33-34 Minimum, 47-48 Maximum)",14.0,,31 (49-63),4.0,90.0,6.0,25.0,4,0.9x,,,5.0,0.0,0.0,Y,,,,
+,,,,,,,,,,,,,,,,,,,,,
+Specials,Startup,Active Frames,Endlag,FAF,Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Cooldown,Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,,,
+Neutral Special: Charge Darts,9 (Initial Startup),"Darts charged f33, f57, f81. Can hold charge until darts are stored or thrown.
+Store charge (Cancel and Roll) f10-",6 (Store Charge),"16 (Minimum)
+87 (Full Charge Minimum)",,,,,,,,,,,,"It will always take 33 frames to charge a single dart and 57 to charge 2, regardless of how many stored. Being hit while charging neutral special will cause Ranno to lose all charged darts. Stored darts are lost on parry. The charge cancel will store an extra dart if the charge frame occurs on the first frame of endlag.",,,,,
+Neutral Special: Store Charge (Roll),3,(Invulnerable 4-17),12,30,,,,,,,,,,,,"Must go through min 9 frames of needle charge before you can store charge, making the fastest charge cancel FAF when rolling 39 frames. Stored darts are lost on parry.",,,,,
+Neutral Special: Throw Darts,"9 (Initial Startup)
+1 (Dart Throw)","Darts spawn 11-31, 13-33, 15-35, 17-37 
+(From charge, active 2-22, 4-24, 6-26, 8-28)","18 (1 Dart)
+16 (2 Darts)
+14 (3 Darts)
+12 (4 Darts)","38 (1 Dart)
+36 (2 Darts)
+34 (3 Darts)
+32 (4 Darts)",1.0,361.0,4.0,0.0,3.0,1x,,6.0,0.0,0.0,Y,"Force flinch value of 1, applies 1 poison stack per dart. The endlag for throwing darts will always begin from f20 onwards (or f11 onwards from the charge state). This endlag scales down with the amount of darts thrown. When landing during an airborne dart throw, the angle of each following dart will change to their grounded angle. All darts will reflect upon a single dart being parried.",,,,,
+Forward Special: Tongue (Grounded),16,17-35 (See Forward Special: Swallow on hitting another character. Will spit back characters who have been trapped in bubble in the last 60 frames),"41 (Whiff)
+28 (Spit Back)
+0-16 (Tongue Slingshot)","77 (Whiff)
+41 (Spit Back - FAF from Hit)
+18-51 (Tongue Slingshot)",6.0,361.0,5.0,0.0,1.0,1x,,10.0,0.0,0.0,N,"Parrying Ranno's tongue will begin a unique endlag animation of 65 frames (starting after the tongue fully retracts, adding a further 8-14 frames of endlag). Standard 40 frames of parry stun will begin after this. You are unable to swallow an opponent with forward special if they been trapped in a bubble in the last 60 frames. If tongue connects with an object, platform, ground or wall Ranno will be pulled towards it. The endlag and FAF of the slingshot will scale based on the distance of Ranno to the slingshot point. Ranno will enter prat-fall with 8 frames of prat-fall landing lag if an object he has connected to breaks, even is he is already grounded at the time, unless the object is a Ranno bubble.",,,,,
+Forward Special: Tongue (Airborne),16,17-35 (See Forward Special: Swallow on hitting another character. Will spit back characters who have been trapped in bubble in the last 60 frames),"41 (Whiff)
+28 (Spit Back)
+0-17 (Tongue Slingshot)","77 (Whiff)
+41 (Spit Back - FAF from Hit)
+18-52 (Tongue Slingshot)",6.0,361.0,5.0,0.0,1.0,1x,60 (Refreshes instantly once grounded),10.0,0.0,0.0,N,"On whiff Ranno begins falling slowly from f48, accelerating in speed downwards until actionable on f77. Parrying Ranno's tongue will begin a unique endlag animation of 65 frames (starting after the tongue fully retracts, adding a further 8-14 frames of endlag), stalling him in the air before slowly falling during the last 10 frames. Standard 40 frames of parry stun will begin upon landing. You are unable to swallow an opponent with forward special if they been trapped in a bubble in the last 60 frames. If tongue connects with an object, platform, ground or wall Ranno will be pulled towards it. The endlag and FAF of the slingshot will scale based on the distance of Ranno to the slingshot point. Ranno will enter prat-fall if an object he has connected to breaks, even entering a prat-fall landing lag state while already grounded, unless the object is a Ranno bubble.",,,,,
+Forward Special: Swallow,25 (Pull-in and Swallow),1-12 (Anti-Projectile Hitbox) (Intangible 26-61) ,36 (Swallow - Intangible),62 (Ranno and Swallowed Character in Bubble),,,,,,,,,,,Y,"A large anti-projectile hitbox appears on grabbing a character which lasts for 12 frames which has no effect on characters. Including this time, there are 25 frames after Ranno's tongue grabs a character before they are succesfully swallowed. Interrupting Ranno during the 25 frames startup of will knock the grabbed character away using the spit-back values. Once swallowed, both Ranno and the swallowed character become intangible for 36 frames before immediately becoming actionable, with the swallowed character reappearing trapped in the bubble. Bubble has a base time of 40 frames before a character escapes. Each stack of poison will add an additonal 40 frames in the bubble. Characters trapped in the bubble by Ranno's tongue will have their double-jump refreshed.",,,,,
+Up Special: Poison Lunge,10,"11-26 (Wall-Jump Cancellable 8-, Dive Cancellable 18-32, Spin Cancellable 19-27)",18 (1-6 Dive Cancellable),45 (Prat-fall with 8 frames landing lag),4.0,361.0,8.0,20.0,5.0,1x,,5.0,20.0,0.0,Y,Applies 1 poison stack.,,,,,
+Up Special: Poison Dive,"(Poison Lunge)
+9 (Poison Dive)","9- (Wall-Jump Cancellable 2-, Jump-Cancellable 33-)",28 (On Landing),29 (On Landing),5.0,361.0,8.0,65.0,6.0,1x,,7.0,60.0,0.0,Y,Applies 1 poison stack.,,,,,
+Up Special: Poison Spin,"(Poison Lunge)
+9 (Poison Spin)","10-11, 18-19, 26-27, 34-35, 42-43, 50-51 (Minimum), 58-59, 66-67, 74-75, 82-83, 90-91, 98-99 (Maximum)",8,"Minimum: 67 (85-93)
+Maximum: 115 (133-141)
+(Prat-fall with 8 frames landing lag)",1.0,90.0,2.0,0.0,1,1x,,3.0,0.0,9.0,Y,Applies 1 poison stack per hit. Can not trigger galaxy kill effect.,,,,,
+Up Special: Poison Spin (Finisher),,"58 (Minimum), 106 (Maximum)",,,1.0,80.0,10.0,10.0,2,1x,,6.0,10.0,6.0,Y,Applies 1 poison stack,,,,,
+Up Special: Poison Spin Projectiles,"(Poison Lunge)
+9 (Poison Spin)","
+10, 26, 30, 42, 46, 50 (Minimum), 58, 62, 66, 70, 74, 78, 82, 86, 90, 94, 98, 102 (Maximum)",,,1.0,361.0,4.0,0.0,3.0,1x,,6.0,0.0,0.0,Y,"Force flinch value of 1, applies 1 poison stack per dart",,,,,
+Down Special: Create Bubble (Grounded),36 (Bubble Spawn),Bubble spawns f37. Can choose which side to throw the bubble up until f37. Can control the bubble immediately from f37 by holding special (see Summon Bubble for endlag).,25.0,62,,,,,,,20 (Bubble Burst),,,,,"Bubble lasts for 900 frames before beginning its 20 frame pop animation. During the pop animation Ranno is still able to use the Summon Bubble variation of Down Special in order to air-stall, making it impossible to buffer a new bubble creation during this period. Characters will be trapped in the bubble for a base time of 40 frames before escaping. Each stack of poison will add an additonal 40 frames in the bubble. You are unable to swallow an opponent with forward special if they been trapped in a bubble in the last 60 frames and will instead spit them back. You can control the bubble immediately after summoning it by holding special from f37 onwards. This will put you into the 'Summon Bubble' state, which means that your endlag will be lowered to 6 frames. If performing this in the air you will lose your one air-time use stall. Opponents will knock back the bubble 1.5x further than Ranno.",,,,,
+Down Special: Create Bubble (Airborne),36 (Bubble Spawn),"Bubble spawns f37. Can control the bubble immediately from f37 by holding special, consuming your mid-air stall use (see Summon Bubble for endlag)",10.0,47,,,,,,,20 (Bubble Burst),,,,,,,,,,
+Down Special: Summon Bubble,6,Bubble commanded to move from f6. Tap special for short bubble distance or hold for full control until you release special or bubble pops. Will stall in mid-air once per air-time for up to 51 frames before falling very slowly.,5.0,12 (Minimum),,,,,,,"30 (Summon)
+60 (Bubble Control after Hit)",,,,,"Can tap special for short bubble distance or hold for full control until you release special or the bubble pops. Will stall in mid-air once per air-time for up to 51 frames before falling very slowly. This mid-air stall does not refresh by summoning a new bubble. During the pop animation Ranno is still able to use the Summon Bubble variation of Down Special in order to air-stall, making it impossible to buffer a new bubble creation during this period. 30 frame cooldown applies 1st frame of endlag. A further cooldown of  60 frames applies to controlling the bubble's movement anytime the bubble is hit by an opponent. This cooldown does not prevent Ranno from entering the Summon Bubble state.",,,,,
+,,,,,,,,,,,,,,,,,,,,,
+Poison:,"Poisoned players will take 1% damage each time they attack, with the only way to remove stacks being to physically hit another character, killing the player who applied them or by dying. Up to 4 stacks of poison can be applied to a single character, with each stack of poison corresponding to the player who applied it. The oldest stack of poison is removed when new stacks are applied.				",,,,,,,,,,,,,,,,,,,,

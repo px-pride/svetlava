@@ -1,0 +1,63 @@
+Kragg 2.1.5.3,,,,,,,,,,,,,,,,,,,,,,,,,
+Ground Moves,Startup,Active Frames,Endlag (Hit),Endlag (Whiff),FAF (Whiff),Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,,,,,,,
+Jab 1,4.0,5-6,"14 (Cancellable into Jab 2 7-12 (Window 1), 13-14 (Window 2) and Tilts 7-14)",,21,4,361,4,0,2,1x,4,0,6,Y,Force flinch value of 1,,,,,,,,,
+Jab 2,"5 (13-17, Actual Startup)
+11-16 (Window 1)
+19 (Window 2)",6-7 (18-19),"13 (Cancellable into Jab 3 8-11 (Window 1), 12-13 (Window 2), Tilts 8-13, Jump-Cancellable 3-13)","13 (Cancellable into Jab 3 8-11 (Window 1), 12-13 (Window 2) and Tilts 8-13)",21 (33),4,60,4,0,1,1x,5,0,6,Y,"Hitting your opponent with either jab 1 or jab 2 allows you to jump-cancel the last 11 frames of endlag on Jab 2. Jab 2 has varying startup depending on when the attack is input. The frames for Window 1 are 13-18 or frames 7-12 of Jab 1 endlag, with an input at any time in this window causing the attack to begin after 5 frames of startup. All remaining endlag frames (13-14) can be considered window 2, in which the 5 frames of startup will always occur after the remaining frames of endlag regardless of when the input was made. During window 2 the active frames will always begin on f26 on whiff, locking the 2nd hit from beginning until 20 frames after the last active hitbox.",,,,,,,,,
+Jab 3,"5 (27-31, Actual Startup)
+12-15 (Window 1)
+18 (Window 2)",6-7 (32-33),19,,27 (53),6,361,8,55,3,1x,8,70,6,Y,"4 frames hit lockout. Jab 3 has varying startup depending on when the attack is input. The frames for Window 1 are 27-30 or frames 8-11 of Jab 2 endlag, with an input at any time in this window causing the attack to begin after 5 frames of startup. All remaining endlag frames (12-13) can be considered window 2, in which the 5 frames of startup will always occur after the remaining frames of endlag regardless of when the input was made. During window 2 the active frames will always begin on f38 on whiff, locking the 3rd hit from beginning until 19 frames after the last active hitbox.",,,,,,,,,
+Dash Attack,7.0,8-15 ,15 (Cancellable into a Jab/Tilt 2-15),23,39,8,361,6,45,2,1x,7,25,6,Y,4 frames hit lockout,,,,,,,,,
+Forward Tilt,9.0,10-12,9,14,27,7,361,8,50,1,1x,8,50,6,Y,,,,,,,,,,
+Up Tilt Hit 1,4.0,5-6,10,15,28,2,150,8,0,1,1x,2,0,5,Y,ASDI Multiplier of 0.,,,,,,,,,
+Up Tilt Hit 2,,9-12,,,,10,90,8,40,1,1x,8,50,0,Y,,,,,,,,,,
+Down Tilt,3.0,4-6,8,12,19,7,361,4,45,1,1x,7,25,6,Y,,,,,,,,,,
+Forward Strong,24.0,25-29,19,29,59,18,45,9,125,3,1x,8,100,0,Y,10 frames hit lockout,,,,,,,,,
+Up Strong,16.0,17-21,20,30,52,16,90,9,110,7,1x,8,100,0,Y,20 frames hit lockout,,,,,,,,,
+Up Strong (Sourspot),,17-21,,,,6,120,6,80,3,1x,4,0,0,Y,10 frames hit lockout,,,,,,,,,
+Down Strong (Centre),12.0,13-16,20,30,49,11,90,7,120,8,1x,8,80,6,Y,10 frames hit lockout,,,,,,,,,
+Down Strong (Front/Behind),,13-18,,,,10,50/130,7,115,2,1x,6,80,0/6,Y,10 frames hit lockout,,,,,,,,,
+Taunt,12.0,13-15,57,57,73,4,270,3,30,1,1x,4,25,0,Y,,,,,,,,,,
+,,,,,,,,,,,,,,,,"13 (Cancellable into Jab 3 8-11 (Window 1), 12-13 (Window 2) and Tilts 8-13)",,,,,,,,,
+,"*Kragg's default landing lag is 6 frames, meaning that all moves with lower landing than this value default to 6. Landing during the last 5 frames of an aerial will cause it to autocancel into the default landing lag state regardless of hit or whiff (6 frames)",,,,,,,,,,,,,,,,,,,,,,,,
+Aerial Moves,Startup,Active Frames,Endlag (Hit),Endlag (Whiff),FAF (Whiff),Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Landing Lag (Hit),Landing Lag (Whiff),Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,,,,,
+Nair Hit 1,4,5-6,12,18,38,4.0,55.0,7.0,30,1.0,1x,6.0,9.0,5.0,10.0,0.0,Y,10 frames hit lockout,,,,,,,
+Nair Hit 2,,9-10,,,,4.0,80.0,7.0,25,1.0,1x,,,5.0,10.0,0.0,Y,,,,,,,,
+Nair Hit 3,,13-14,,,,4.0,100.0,7.0,30,1.0,1x,,,5.0,10.0,0.0,Y,8 frames hit lockout,,,,,,,
+Nair Hit 4,,17-19,,,,8.0,361.0,7.0,40,1.0,1x,,,5.0,10.0,0.0,Y,8 frames hit lockout,,,,,,,
+Fair ,11,12-17,13,20,38,11.0,40.0,6.0,85,2.0,1x,8.0,12.0,8.0,50.0,0.0,Y,"Hitbox is disjointed for f12-14, leg hurtbox extends fully f15",,,,,,,
+Bair,7,8-15,9,14,30,9.0,55.0,6.0,40,2.0,1x,4*,8.0,6.0,25.0,6.0,Y,,,,,,,,
+Up Air ,12,13-15,14,21,37,11.0,90.0,9,70,2.0,1x,4*,8.0,8.0,75.0,6.0,Y,3 frames hit lockout,,,,,,,
+Dair,13,14-16,13,20,37,11.0,270.0,6.0,60,2.0,1x,4*,8.0,8.0,40.0,6.0,Y,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+Specials,Startup,Active Frames,Endlag,FAF,Damage ,Angle,Base Knockback,Knockback Scaling,Priority,Hitstun Modifier,Cooldown,Base Hitpause,Hitpause Scaling,Angle Flipper,Kills Projectiles,Notes,,,,,,,,,
+Neutral Special: Create Rock,26 (Pull Rock),(Inputting dodge 2-6 will prevent rock creation),7.0,34.0,,,,,,,,,,,,"Interrupting Kragg before f27 will prevent a rock from being created. Hitting Kragg anytime from f27- will cause him to be in hitstun with the successfully pulled rock in his hands. Inputting dodge during frames 2-6 of startup will prevent rock creation if one does not already exist, and instead the move will become active with the rock pickup hitbox. Rock will be active if falling (off a broken pillar for example) or moved by a hitbox from another character. In this case the rock will deal 7 damage and have a force flinch value of 0, allowing it to be crouch cancelled. A rock which falls from a pillar or platform will deal identical knockback to a rock thrown by down throw (with the damage and force flinch value being altered per above). Attacks which can move the rock (such as Forsburn's cape, Etalus up air etc.) will set the rock's other knockback values to match either forward throw or neutral throw based on the horizontal speed that the rock is travelling. If the horizontal speed is greater than 8 it will match forward throw, anything beneath this will deal knockback identical to neutral throw.",,,,,,,,,
+Neutral Special: Rock Pickup (Ground/Air),6,"7 (Rock Pickup, inputting dodge 1-5 will prevent rock pickup) 
+7-8 (Rock Shine)","5 (Rock Pickup)
+4 (Rock Shine)",13.0,4,60,5,55.0,2.0,1x,,4.0,30.0,0.0,Y,"An existing rock near Kragg will be picked up on f8, interrupting the active frames. Hitting Kragg anytime from f8- will cause him to be in hitstun with the rock in his hands. Inputting dodge during the first 5 frames of startup will prevent a nearby rock from being picked up and will perform rock shine as usual.",,,,,,,,,
+Rock: Shards,"10 (Grounded rock) 
+11 (Airborne rock)","11- (Grounded rock)
+12- (Airborne rock)",,,3,361,6,30.0,1.0,0.75x,,6.0,0.0,0.0,Y,"Breaking the rock has 10 frames hitpause, with 1 further frame of hitpause on breaking airborne rocks due to rock state change.",,,,,,,,,
+Rock: Neutral Throw,6,7-,12.0,19.0,8,361,7,40.0,3.0,0.8x,,8.0,0.0,3.0,Y,Force flinch value of 2,,,,,,,,,
+Rock: Forward Throw,6,7-,12.0,19.0,8,361,8,40.0,3.0,0.8x,,8.0,0.0,0.0,Y,Force flinch value of 2,,,,,,,,,
+Rock: Up Throw,6,7-,12.0,19.0,8,90,7,40.0,3.0,0.8x,,8.0,0.0,3.0,Y,Force flinch value of 2,,,,,,,,,
+Rock: Down Throw,6,7-,12.0,19.0,8,270,6,40.0,3.0,0.8x,,8.0,0.0,3.0,Y,Force flinch value of 2,,,,,,,,,
+Forward Special: Ground,14,"15-90 (Armour 15-91, Cancellable 42-, Jump-Cancellable on Hit)",32 (Jump-Cancellable on Hit),"74 (Minimum)
+123 (Maximum)",4,55,9,30.0,1.0,0.75x,,5.0,10.0,0.0,Y,"To turnaround, Kragg must be moving on the ground with an active hitbox for 9 frames, meaning Kragg can turnaround while on the ground from frame 24 onwards or any time after 9 frames upon landing, causing the hitbox to become inactive but your super armour to remain. The hitbox will remain inactive for 18 frames before becoming active again if in the active window. Super armour will always be lost on frame 92 after Kragg has entered the endlag state, which also interrupts the turnaround animation. Forward-special is jump-cancellable on hitting a character during active frames and endlag. Holding back on the same frame you jump-cancel will cause Kragg to turnaround on the first frame of jump-squat. Hitting a rock, pillar, Sylvanos flower or Ranno's bubble will only make forward-special jump-cancellable for the next 10 frames after hitpause.",,,,,,,,,
+Forward Special: Aerial,14,"15-90 (Armour 15-91, Cancellable 42-, Jump-Cancellable on Hit)",32 (Jump-Cancellable on Hit),"74 (Minimum) 
+123 (Maximum)",4,55,8,20.0,1.0,0.75x,,5.0,10.0,0.0,Y,,,,,,,,,,
+Forward Special: Pillarless Cancel,2-15 (Startup for Breaking Existing Pillar),"(Performed by cancelling forward-special 1-14 with air-dodge,)",9.0,11-24 (Prat-fall with 11 frames of landing lag),,,,,,,,,,,,Destroys existing pillar 2 frames after cancel has been input. Interrupting Kragg on this frame does not prevent the pillar from breaking once pillarless has been input.,,,,,,,,,
+Up Special: Pillar,13,"14 (Minimum), 14-25 (Maximum) 
+(Pillar has Invulnerability while rising and Projectile Invulnerability for 60 frames afterwards. Maximum pillar height is stage dependent, active frames and FAF may vary. Double jump and air-dodge always refresh on f14)",25.0,"40 (Minimum)
+51 (Maximum)",7,90,6,10.0,3.0,1x (0.25x against Grounded Characters),"Once per airtime, land on ground/platform to refresh",8.0,0.0,0.0,Y,"Extended parry stun. Spawning a pillar will increase Kragg's vertical position by 80px. Pillar's maximum height is dependent on the blastzone height, meaning active frames and FAF may vary slightly. Regardless of the height of the pillar, Kragg's double jump and air-dodge will be refreshed on frame 14 immediately after start-up. Breaking the pillar adds 10 frames hitpause. Pillar hitstun is 1/4 the time if hitting a grounded opponent. Crouch cancelling a pillar will prevent your character from entering hitstun at all. Air-dodging down towards a pillar while it's rising will make you waveland onto it. Pillar has full invulnerability while rising and then projectile invulnerability for 60 frames afterwards. Successfully parrying a move while on the pillar will provide the pillar projectile invulnerability for 60 frames. If a character or rock is on the pillar anytime after 90 frames of it being spawned the pillar will slowly move downwards. If a character leaves the pillar unoccupied while it is descending it will continue to fall for a further 20 frames before stopping. Each time a character re-lands and leaves the pillar unoccupied following this will increase the time Pillar falls while unoccupied for a further 5 frames i.e. 20 frames, 25 frames, 30 frames and so on. If a character is on the pillar when it is broken they will go into prat-fall unless they are currently invulnerable, in which case they will lose their invulnerability. If you are wrapped by Maypul and standing on a pillar as it is broken you will float in place and will not enter prat-fall upon becoming actionable. Prat-fall landing lag is 30 frames if you are on the pillar when it is broken for all characters. If both sides of the pillar sink into the stage floor it will break immediately.",,,,,,,,,
+Up Special: Pillarless,1 (Startup for Breaking Existing Pillar),,9.0,10 (Prat-fall with 11 frames of landing lag),,,,,,,,,,,,Destroys existing pillar on 2nd frame of animation. Interrupting Kragg on this frame does not prevent the pillar from breaking once pillarless has been input.,,,,,,,,,
+Down Special Hit 1 (Grounded),"12 (Summon Spike)
+3 (Spike Emerges)",16-27,16.0,32.0,2,361,3,40.0,3.0,1x,60 (Applied f15),6.0,0.0,6.0,Y,Extended parry stun. Interrupting Kragg anytime before frame 13 (1-12) will prevent this spike from spawning.,,,,,,,,,
+Down Special Hit 2 (Grounded),"13 (Summon Spike)
+11 (Spike Emerges)",25-36,,,4,361.0,4,40.0,3.0,1x,,6.0,0.0,6.0,Y,Extended parry stun. Interrupting Kragg anytime before frame 14 (1-13) will prevent this spike from spawning. Endlag value is based on this summon frame.,,,,,,,,,
+Down Special Hit 3 (Grounded),37 (Summon Spike),38-57,,,10,90.0,11,20.0,3.0,1.2x,,8.0,0.0,0.0,Y,"Extended parry stun. Force flinch value of 2. Interrupting Kragg by hitting him anytime before frame 38 (1-37) will prevent this spike from spawning. Spike hitbox extends further upwards and backwards from frame 44, allowing it to hit characters from beneath Spirit Tree's platforms. Ground detection width for this spike is only 9px as opposed to the full sprite.",,,,,,,,,
+Down Special: Aerial Stomp,"19-20 (Grounded)
+21 (Airborne) 
+(Landing 1-8 transitions into Grounded Down Special, landing 9-19 reduces startup to 19, landing f20 reduces startup to 20)","20-22/21-23 (Grounded)
+22-24 (Airborne)",13.0,"36/37 (Grounded f9-20)
+38 (Airborne/Grounded f21-)",14.0,300.0,5.0,90.0,2.0,1x,,8.0,40.0,0.0,Y,10 frames hit lockout,,,,,,,,,

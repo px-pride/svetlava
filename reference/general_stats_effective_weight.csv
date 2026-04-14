@@ -1,0 +1,101 @@
+None,Character,"Effective Weight - Stats that affect vertical and horizontal knockback, drift, gravity, and air friction.",,,,,,,
+Knockback Adjustment ,,"The standard 'weight' stat. 
+Dictates how far a move hits a character.
+Functions as a multiplier for the knockback formula that affects the KB scaling half as seen here:
+
+BKB + ( KBS * KBA * percentage * 0.12)
+
+Note that Etalus' ice armor applies a multilpier of 0.7 to the final value of the formula.",,,Gravity Accel,,"Relative speed characters accelerate downwards due to gravity while NOT in hitstun.
+
+Measured in pixels per frame per frame.",,
+Absa,1.1,,,,Absa,0.3,,,
+Clairen,1.0,,,,Clairen,0.5,,,
+Elliana,0.9,,,,Elliana,0.4,,,
+Etalus,0.9,,,,Etalus,0.55,,,
+Forsburn,1.0,,,,Forsburn,0.5,,,
+Hodan,0.9,,,,Hodan,0.6,,,
+Kragg,0.9,,,,Kragg,0.6,,,
+Maypul,1.1,,,,Maypul,0.5,,,
+Mollo,1.0,,,,Mollo,0.5,,,
+Olympia,0.98,,,,Olympia,0.65,,,
+Orcane,1.0,,,,Orcane,0.5,,,
+Ori,1.15,,,,Ori,0.5,,,
+Pomme,1.1,,,,Pomme,0.35,,,
+Ranno,1.05,,,,Ranno,0.45,,,
+Shovel Knight,0.95,,,,Shovel Knight,0.5,,,
+Sylvanos,0.95,,,,Sylvanos,0.6,,,
+Wrastor,1.2,,,,Wrastor,0.3,,,
+Zetterburn,1.0,,,,Zetterburn,0.5,,,
+,,,,,,,,,
+Hitstun Gravity Accel,,"Speed characters accelerate downwards due to gravity while in hitstun (affects vertical KOs).
+
+Measured in pixels per frame per frame.",,,Air Friction,,"Affects horizontal speed and mitigates knockback horizontally during hitstun (slows movement through the air after a hit). Also affects inward Drift DI.
+
+(Unconfirmed) Measured in pixels per frame per frame.",,
+Absa,0.45,,,,Absa,0.04,,,
+Clairen,0.5,,,,Clairen,0.02,,,
+Elliana,0.45,,,,Elliana,0.05,,,
+Etalus,0.5,,,,Etalus,0.04,,,
+Forsburn,0.5,,,,Forsburn,0.04,,,
+Hodan,0.52,,,,Hodan,0.04,,,
+Kragg,0.53,,,,Kragg,0.04,,,
+Maypul,0.5,,,,Maypul,0.06,,,
+Mollo,0.5,,,,Mollo,0.02,,,
+Olympia,0.51,,,,Olympia,0.05,,,
+Orcane,0.5,,,,Orcane,0.07,,,
+Ori,0.5,,,,Ori,0.03,,,
+Pomme,0.45,,,,Pomme,0.04,,,
+Ranno,0.5,,,,Ranno,0.02,,,
+Shovel Knight,0.5,,,,Shovel Knight,0.04,,,
+Sylvanos,0.51,,,,Sylvanos,0.06,,,
+Wrastor,0.45,,,,Wrastor,0.05,,,
+Zetterburn,0.5,,,,Zetterburn,0.04,,,
+,,,,,,,,,
+Air Accel,,"A character's aerial 'drift' when holding left/right in the air. Does not affect 'Drift DI'.
+
+Measured in pixels per frame per frame.",,,Max Fall Speed,,"Maximum fall speed w/o fast fall.
+
+Measured in pixels per frame.
+
+Etalus has a Max Fall Speed of 11.00 when in ice armor.",,
+Absa,0.4,,,,Absa,8,,,
+Clairen,0.35,,,,Clairen,10,,,
+Elliana,0.4,,,,Elliana,9,,,
+Etalus,0.3,,,,Etalus,6,,,
+Forsburn,0.3,,,,Forsburn,10,,,
+Hodan,0.3,,,,Hodan,11,,,
+Kragg,0.3,,,,Kragg,11,,,
+Maypul,0.2,,,,Maypul,10,,,
+Mollo,0.3,,,,Mollo,10,,,
+Olympia,0.3,,,,Olympia,11,,,
+Orcane,0.25,,,,Orcane,9,,,
+Ori,0.3,,,,Ori,10,,,
+Pomme,0.3,,,,Pomme,8,,,
+Ranno,0.3,,,,Ranno,10,,,
+Shovel Knight,0.3,,,,Shovel Knight,10,,,
+Sylvanos,0.2,,,,Sylvanos,11,,,
+Wrastor,0.36,,,,Wrastor,8,,,
+Zetterburn,0.3,,,,Zetterburn,10,,,
+,,,,,,,,,
+Fast Fall Speed,,"Maximum fall speed in fast fall.
+
+Measured in pixels per frame.",,,,,,,
+Absa,12.0,,,,,,,,
+Clairen,13.0,,,,,,,,
+Elliana,11.0,,,,,,,,
+Etalus,15.0,,,,,,,,
+Forsburn,14.0,,,,,,,,
+Hodan,16.0,,,,,,,,
+Kragg,16.0,,,,,,,,
+Maypul,15.0,,,,,,,,
+Mollo,14.0,,,,,,,,
+Olympia,16.0,,,,,,,,
+Orcane,12.0,,,,,,,,
+Ori,15.0,,,,,,,,
+Pomme,12.0,,,,,,,,
+Ranno,13.0,,,,,,,,
+Shovel Knight,13.0,,,,,,,,
+Sylvanos,16.0,,,,,,,,
+Wrastor,11.0,,,,,,,,
+Zetterburn,14.0,,,,,,,,
+,,,,,,,,,

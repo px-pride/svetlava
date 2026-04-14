@@ -1,0 +1,218 @@
+None,Character,Movement - Various stats for ground speeds and friction.,,,,,,,
+Ground Friction,,"How much characters slow down at any point on the ground. 
+
+(Unconfirmed) Measured in pixels per frame per frame.
+
+Etalus has a ground friction of 0.10 on ice.",,,Dash Speed,,"Constant dash velocity after initial dash speed.
+
+Measured in pixels per frame.
+
+Absa has a 'dash speed' stat of 22 on her up special.
+
+Etalus has a dash speed of 5.50 on ice.
+
+Wrastor has a dash speed of 8.00 inside his side special.",,
+Absa,0.63,,,,Absa,6.25,,,
+Clairen,0.4,,,,Clairen,6.5,,,
+Elliana,0.65,,,,Elliana,5.5,,,
+Etalus,0.3,,,,Etalus,5.0,,,
+Forsburn,0.4,,,,Forsburn,6.0,,,
+Hodan,0.6,,,,Hodan,6.0,,,
+Kragg,0.5,,,,Kragg,5.75,,,
+Maypul,1.0,,,,Maypul,9.0,,,
+Mollo,0.5,,,,Mollo,6.5,,,
+Olympia,0.35,,,,Olympia,5.3,,,
+Orcane,0.4,,,,Orcane,7.0,,,
+Ori,0.7,,,,Ori,7.0,,,
+Pomme,0.5,,,,Pomme,6.25,,,
+Ranno,0.7,,,,Ranno,7.5,,,
+Shovel Knight,0.6,,,,Shovel Knight,6.0,,,
+Sylvanos,0.8,,,,Sylvanos,7.5,,,
+Wrastor,0.63,,,,Wrastor,5.5,,,
+Zetterburn,0.5,,,,Zetterburn,6.5,,,
+,,,,,,,,,
+Initial Dash Speed,,"Initial speed when starting a dash.
+
+(Unconfirmed) Dashing off platforms during this state can give a boosted double jump or drop through.
+
+Etalus has an initial dash speed of 5.50 on ice.
+
+Measured in pixels per frame.",,,Initial Dash Accel,,"This stat has been removed and has no effect in-game.
+
+Measured in pixels per frame per frame.
+",,
+Absa,4.0,,,,Absa,1.0,,,
+Clairen,7.5,,,,Clairen,-,,,
+Elliana,5.5,,,,Elliana,-,,,
+Etalus,5.0,,,,Etalus,0.2,,,
+Forsburn,7.0,,,,Forsburn,1.0,,,
+Hodan,6.25,,,,Hodan,-,,,
+Kragg,6.25,,,,Kragg,1.0,,,
+Maypul,9.0,,,,Maypul,2.0,,,
+Mollo,7.25,,,,Mollo,-,,,
+Olympia,6.75,,,,Olympia,-,,,
+Orcane,7.0,,,,Orcane,1.0,,,
+Ori,8.0,,,,Ori,2.0,,,
+Pomme,7.0,,,,Pomme,-,,,
+Ranno,7.5,,,,Ranno,-,,,
+Shovel Knight,6.25,,,,Shovel Knight,-,,,
+Sylvanos,8.0,,,,Sylvanos,-,,,
+Wrastor,5.5,,,,Wrastor,1.0,,,
+Zetterburn,7.0,,,,Zetterburn,1.5,,,
+,,,,,,,,,
+Initial Dash Time,,"Number of frames after a dash input during which attacks register as dash attacks.
+
+This also determines dash dance length. 
+
+Can be cancelled with jump squat, dash attack, parry, roll, or specials.
+
+Above rules only apply if you do not input a baby dash (1 frame dash input).",,,Dash Stop Time,,"Number of frames the dash stop animation lasts after ending a dash (outside of the Initial Dash Time). 
+
+Can be cancelled with jump squat, crouch, dash turn-around, parry, roll, or specials.
+
+Normals are buffered to happen at the end of dash stop. It's faster to crouch out of dash first before performing grounded normals.",,
+Absa,8.0,,,,Absa,4.0,,,
+Clairen,16.0,,,,Clairen,6.0,,,
+Elliana,8.0,,,,Elliana,6.0,,,
+Etalus,14.0,,,,Etalus,6.0,,,
+Forsburn,16.0,,,,Forsburn,4.0,,,
+Hodan,14.0,,,,Hodan,6.0,,,
+Kragg,12.0,,,,Kragg,4.0,,,
+Maypul,10.0,,,,Maypul,6.0,,,
+Mollo,14.0,,,,Mollo,4.0,,,
+Olympia,8.0,,,,Olympia,8.0,,,
+Orcane,12.0,,,,Orcane,4.0,,,
+Ori,14.0,,,,Ori,6.0,,,
+Pomme,14.0,,,,Pomme,4.0,,,
+Ranno,8.0,,,,Ranno,4.0,,,
+Shovel Knight,10.0,,,,Shovel Knight,6.0,,,
+Sylvanos,10.0,,,,Sylvanos,4.0,,,
+Wrastor,16.0,,,,Wrastor,4.0,,,
+Zetterburn,14.0,,,,Zetterburn,4.0,,,
+,,,,,,,,,
+Dash Stop Friction,,"
+This stat has been removed and has no effect in-game.
+
+Only applies to dash stop. 
+
+Does not stack with Ground Friction.
+
+Measured in pixels per frame per frame.
+",,,Dash Turn Time,,"Number of frames it takes each character to turn out of dash.
+
+Can cancel this animation with jump squat, parry, roll, or specials (but NOT crouch).
+
+This is the window to perform a Reverse Aerial Rush (jumping within dash turn time).
+
+Etalus has a dash turn time of 22.00 on ice.
+
+Wrastor has a dash turn time of 6.00 inside his side special.",,
+Absa,2.0,,,,Absa,10.0,,,
+Clairen,-,,,,Clairen,10.0,,,
+Elliana,-,,,,Elliana,12.0,,,
+Etalus,0.3,,,,Etalus,14.0,,,
+Forsburn,2.0,,,,Forsburn,10.0,,,
+Hodan,-,,,,Hodan,16.0,,,
+Kragg,2.0,,,,Kragg,10.0,,,
+Maypul,3.0,,,,Maypul,10.0,,,
+Mollo,-,,,,Mollo,8.0,,,
+Olympia,-,,,,Olympia,9.0,,,
+Orcane,1.0,,,,Orcane,12.0,,,
+Ori,3.0,,,,Ori,10.0,,,
+Pomme,-,,,,Pomme,10.0,,,
+Ranno,-,,,,Ranno,8.0,,,
+Shovel Knight,-,,,,Shovel Knight,18.0,,,
+Sylvanos,-,,,,Sylvanos,10.0,,,
+Wrastor,2.0,,,,Wrastor,10.0,,,
+Zetterburn,1.2,,,,Zetterburn,10.0,,,
+,,,,,,,,,
+Dash Turn Accel,,"Slows characters down during turn around in dash. 
+
+More accurate to think of it as dash turn deceleration.
+
+Measured in pixels per frame per frame.
+
+Etalus has a dash turn accel of 0.08 on ice.
+
+Wrastor has a dash turn accel of 2.25 inside his side special.",,,Walk Speed,,"Maximum velocity when walking.
+
+Measured in pixels per frame.
+
+Wrastor has a walk speed of 6.00 inside his side special.",,
+Absa,1.5,,,,Absa,3.0,,,
+Clairen,1.0,,,,Clairen,4.25,,,
+Elliana,1.0,,,,Elliana,3.0,,,
+Etalus,0.25,,,,Etalus,3.0,,,
+Forsburn,1.5,,,,Forsburn,3.25,,,
+Hodan,0.65,,,,Hodan,3.0,,,
+Kragg,0.5,,,,Kragg,3.0,,,
+Maypul,2.0,,,,Maypul,4.5,,,
+Mollo,2.0,,,,Mollo,3.0,,,
+Olympia,1.0,,,,Olympia,2.25,,,
+Orcane,1.5,,,,Orcane,3.0,,,
+Ori,2.0,,,,Ori,3.5,,,
+Pomme,1.5,,,,Pomme,3.25,,,
+Ranno,1.75,,,,Ranno,4.0,,,
+Shovel Knight,0.5,,,,Shovel Knight,3.25,,,
+Sylvanos,2.0,,,,Sylvanos,4.5,,,
+Wrastor,1.5,,,,Wrastor,3.0,,,
+Zetterburn,1.5,,,,Zetterburn,3.25,,,
+,,,,,,,,,
+Walk Accel,,"Acceleration when beginning to walk.
+
+Measured in pixels per frame per frame.
+
+Wrastor has a walk accel of 0.40 inside his side special.",,,Walk Turn Time,,"Number of frames in the walk turn animation.
+
+Can be interrupted by jump squats, normals, strongs (except up-strong without jumping first), rolls, and parries. 
+
+Specials are buffered to happen at the end of walk turn time but only reads the directional input if held by the end (ex. only neutral special will happen if the directional input is let go before walk turn time ends). 
+
+Without dedicated inputs for walking, walk turn animation is difficult to achieve intentionally.",,
+Absa,0.2,,,,Absa,6.0,,,
+Clairen,0.25,,,,Clairen,6.0,,,
+Elliana,0.2,,,,Elliana,6.0,,,
+Etalus,0.2,,,,Etalus,6.0,,,
+Forsburn,0.2,,,,Forsburn,6.0,,,
+Hodan,0.2,,,,Hodan,6.0,,,
+Kragg,0.25,,,,Kragg,6.0,,,
+Maypul,0.5,,,,Maypul,6.0,,,
+Mollo,0.2,,,,Mollo,6.0,,,
+Olympia,0.3,,,,Olympia,9.0,,,
+Orcane,0.2,,,,Orcane,6.0,,,
+Ori,0.5,,,,Ori,6.0,,,
+Pomme,0.2,,,,Pomme,6.0,,,
+Ranno,0.2,,,,Ranno,6.0,,,
+Shovel Knight,0.2,,,,Shovel Knight,6.0,,,
+Sylvanos,0.35,,,,Sylvanos,6.0,,,
+Wrastor,0.2,,,,Wrastor,6.0,,,
+Zetterburn,0.2,,,,Zetterburn,6.0,,,
+,,,,,,,,,
+Waveland Time,,"Number of frames characters slide in the waveland animation.
+
+Can cancel into any grounded attack or a platform drop at any time.
+
+All characters can cancel into jump-squat after 4 frames of waveland time.
+
+Etalus has a waveland time of 12.00 on ice.",,,Waveland Friction,,"Replaces Ground Friction during wavelands.
+
+(Unconfirmed) Measures in pixels per frame per frame.",,
+Absa,6.0,,,,Absa,0.0,,,
+Clairen,8.0,,,,Clairen,0.13,,,
+Elliana,8.0,,,,Elliana,0.12,,,
+Etalus,8.0,,,,Etalus,0.0,,,
+Forsburn,8.0,,,,Forsburn,0.15,,,
+Hodan,8.0,,,,Hodan,0.12,,,
+Kragg,8.0,,,,Kragg,0.1,,,
+Maypul,8.0,,,,Maypul,0.06,,,
+Mollo,9.0,,,,Mollo,0.15,,,
+Olympia,8.0,,,,Olympia,0.07,,,
+Orcane,12.0,,,,Orcane,0.04,,,
+Ori,8.0,,,,Ori,0.06,,,
+Pomme,6.0,,,,Pomme,0.0,,,
+Ranno,8.0,,,,Ranno,0.11,,,
+Shovel Knight,8.0,,,,Shovel Knight,0.13,,,
+Sylvanos,9.0,,,,Sylvanos,0.15,,,
+Wrastor,7.0,,,,Wrastor,0.07,,,
+Zetterburn,8.0,,,,Zetterburn,0.12,,,
+,,,,,,,,,

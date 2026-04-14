@@ -1,0 +1,203 @@
+None,Character,"Aerial - Stats on jumps, jump speed, aerial options and landing lag.",,,,,,,
+Max Air Speed,,"Max horizontal speed. 
+
+Can go faster from knockback or Max Jump Horizontal Speed. For example: Maypul has air speed 6, but max jump horizontal speed 8, so she can get off stage faster than she can get back.
+
+Measured in pixels per frame.
+
+Wrastor has a max air speed of 7.00 inside his side special.",,,Max Double Jumps,,"Self-explanatory.
+
+Elliana has her hover mechanic in place of double jumps, but she does have a short double jump when overheated.",,
+Absa,6.0,,,,Absa,1.0,,,
+Clairen,4.0,,,,Clairen,1.0,,,
+Elliana,6.0,,,,Elliana,0.0,,,
+Etalus,4.0,,,,Etalus,1.0,,,
+Forsburn,4.0,,,,Forsburn,1.0,,,
+Hodan,4.0,,,,Hodan,1.0,,,
+Kragg,4.0,,,,Kragg,1.0,,,
+Maypul,6.0,,,,Maypul,1.0,,,
+Mollo,4.0,,,,Mollo,2.0,,,
+Olympia,5.0,,,,Olympia,1.0,,,
+Orcane,4.0,,,,Orcane,1.0,,,
+Ori,7.0,,,,Ori,1.0,,,
+Pomme,5.5,,,,Pomme,1.0,,,
+Ranno,3.0,,,,Ranno,1.0,,,
+Shovel Knight,6.0,,,,Shovel Knight,1.0,,,
+Sylvanos,4.0,,,,Sylvanos,1.0,,,
+Wrastor,5.0,,,,Wrastor,3.0,,,
+Zetterburn,4.0,,,,Zetterburn,1.0,,,
+,,,,,,,,,
+Jump Start Time,,"Jump squat, which is universally 5 frames.",,,Jump Speed,,"Starting velocity for a full hop. 
+
+Velocity goes down due to gravity.
+
+Measured in pixels per frame.
+
+Etalus has a jump speed of 11.95 when in ice armor.",,
+Absa,5.0,,,,Absa,7.6,,,
+Clairen,5.0,,,,Clairen,10.99,,,
+Elliana,5.0,,,,Elliana,9.99,,,
+Etalus,5.0,,,,Etalus,11.0,,,
+Forsburn,5.0,,,,Forsburn,10.99,,,
+Hodan,5.0,,,,Hodan,11.5,,,
+Kragg,5.0,,,,Kragg,12.0,,,
+Maypul,5.0,,,,Maypul,10.5,,,
+Mollo,5.0,,,,Mollo,10.0,,,
+Olympia,5.0,,,,Olympia,12.45,,,
+Orcane,5.0,,,,Orcane,9.5,,,
+Ori,5.0,,,,Ori,10.5,,,
+Pomme,5.0,,,,Pomme,9.0,,,
+Ranno,5.0,,,,Ranno,11.0,,,
+Shovel Knight,5.0,,,,Shovel Knight,10.99,,,
+Sylvanos,5.0,,,,Sylvanos,12.0,,,
+Wrastor,5.0,,,,Wrastor,7.6,,,
+Zetterburn,5.0,,,,Zetterburn,10.99,,,
+,,,,,,,,,
+Double Jump Speed,,"Starting velocity for a double jump. 
+
+Velocity goes down due to gravity.
+
+Absa's -1.00 means she dips during the start of her double jump. She has a separate, unique stat to determine her upwards acceleration afterwards.
+
+Measured in pixels per frame.
+
+Etalus has a double jump speed of 12.50 in ice armor.
+
+Mollo's third jump has a jump speed of 7.50.",,,Short Hop Speed,,"Starting velocity for a short hop. 
+
+Velocity goes down due to gravity.
+
+Measured in pixels per frame.
+
+Etalus has a short hop speed of 8.10 in ice armor.",,
+Absa,-1.0,,,,Absa,4.5,,,
+Clairen,10.0,,,,Clairen,6.0,,,
+Elliana,6.0,,,,Elliana,5.0,,,
+Etalus,11.5,,,,Etalus,7.4,,,
+Forsburn,10.0,,,,Forsburn,6.0,,,
+Hodan,11.75,,,,Hodan,7.4,,,
+Kragg,12.0,,,,Kragg,7.4,,,
+Maypul,10.5,,,,Maypul,5.5,,,
+Mollo,9.5,,,,Mollo,7.0,,,
+Olympia,10.75,,,,Olympia,7.0,,,
+Orcane,11.5,,,,Orcane,6.0,,,
+Ori,10.5,,,,Ori,6.0,,,
+Pomme,8.0,,,,Pomme,4.5,,,
+Ranno,11.5,,,,Ranno,7.0,,,
+Shovel Knight,10.0,,,,Shovel Knight,6.0,,,
+Sylvanos,12.0,,,,Sylvanos,7.4,,,
+Wrastor,8.0,,,,Wrastor,4.0,,,
+Zetterburn,10.0,,,,Zetterburn,6.0,,,
+,,,,,,,,,
+Max Jump Horizontal Speed,,"Maximum horizontal speed maintained when going from a grounded to aerial state.
+
+Measured in pixels per frame.",,,Walljump Vertical Speed,,"The value your vertical velocity is set to when you walljump.
+
+Measured in pixels per frame.",,
+Absa,8.0,,,,Absa,7.0,,,
+Clairen,6.0,,,,Clairen,9.0,,,
+Elliana,8.0,,,,Elliana,8.0,,,
+Etalus,6.0,,,,Etalus,8.0,,,
+Forsburn,6.0,,,,Forsburn,8.0,,,
+Hodan,6.0,,,,Hodan,9.0,,,
+Kragg,6.0,,,,Kragg,8.0,,,
+Maypul,8.0,,,,Maypul,10.0,,,
+Mollo,5.0,,,,Mollo,8.0,,,
+Olympia,7.0,,,,Olympia,9.0,,,
+Orcane,7.0,,,,Orcane,8.0,,,
+Ori,7.0,,,,Ori,8.0,,,
+Pomme,8.0,,,,Pomme,8.0,,,
+Ranno,4.0,,,,Ranno,8.0,,,
+Shovel Knight,7.0,,,,Shovel Knight,9.0,,,
+Sylvanos,6.0,,,,Sylvanos,9.0,,,
+Wrastor,8.0,,,,Wrastor,6.0,,,
+Zetterburn,6.0,,,,Zetterburn,8.0,,,
+,,,,,,,,,
+Walljump Horizontal Speed,,"The value your horizontal velocity is set to when you walljump.
+
+Measured in pixels per frame.",,,Air Dodge Startup Time,,Number of frames of startup before air dodge invulnerability kicks in.,,
+Absa,6.0,,,,Absa,2.0,,,
+Clairen,5.0,,,,Clairen,2.0,,,
+Elliana,7.0,,,,Elliana,2.0,,,
+Etalus,7.0,,,,Etalus,2.0,,,
+Forsburn,7.0,,,,Forsburn,2.0,,,
+Hodan,6.0,,,,Hodan,2.0,,,
+Kragg,7.0,,,,Kragg,2.0,,,
+Maypul,4.0,,,,Maypul,2.0,,,
+Mollo,6.0,,,,Mollo,2.0,,,
+Olympia,7.0,,,,Olympia,2.0,,,
+Orcane,7.0,,,,Orcane,2.0,,,
+Ori,5.0,,,,Ori,2.0,,,
+Pomme,5.0,,,,Pomme,2.0,,,
+Ranno,7.0,,,,Ranno,2.0,,,
+Shovel Knight,5.0,,,,Shovel Knight,2.0,,,
+Sylvanos,6.0,,,,Sylvanos,2.0,,,
+Wrastor,7.0,,,,Wrastor,2.0,,,
+Zetterburn,7.0,,,,Zetterburn,2.0,,,
+,,,,,,,,,
+Air Dodge Active Time,,"Number of frames of invulnerability in an air dodge, as well as the number of frames of movement in the air dodge.",,,Air Dodge Recovery Time,,Number of frames of endlag before becoming actionable after an air dodge (unless wavelanding).,,
+Absa,12.0,,,,Absa,12.0,,,
+Clairen,12.0,,,,Clairen,12.0,,,
+Elliana,12.0,,,,Elliana,12.0,,,
+Etalus,12.0,,,,Etalus,12.0,,,
+Forsburn,12.0,,,,Forsburn,12.0,,,
+Hodan,12.0,,,,Hodan,12.0,,,
+Kragg,12.0,,,,Kragg,12.0,,,
+Maypul,12.0,,,,Maypul,12.0,,,
+Mollo,12.0,,,,Mollo,12.0,,,
+Olympia,12.0,,,,Olympia,12.0,,,
+Orcane,12.0,,,,Orcane,12.0,,,
+Ori,12.0,,,,Ori,12.0,,,
+Pomme,12.0,,,,Pomme,12.0,,,
+Ranno,12.0,,,,Ranno,12.0,,,
+Shovel Knight,12.0,,,,Shovel Knight,12.0,,,
+Sylvanos,12.0,,,,Sylvanos,12.0,,,
+Wrastor,12.0,,,,Wrastor,12.0,,,
+Zetterburn,12.0,,,,Zetterburn,12.0,,,
+,,,,,,,,,
+Air Dodge Speed,,"This (along with Air Dodge Active Time) determines how far a character moves during their air dodge.
+
+Measured in pixels per frame.",,,Prat Fall Accel,,Multiplier to Air Accel that restricts horizontal control during prat/special/free fall.,,
+Absa,8.0,,,,Absa,0.4,,,
+Clairen,7.5,,,,Clairen,0.6,,,
+Elliana,8.0,,,,Elliana,0.85,,,
+Etalus,7.5,,,,Etalus,0.85,,,
+Forsburn,7.5,,,,Forsburn,0.85,,,
+Hodan,7.5,,,,Hodan,0.7,,,
+Kragg,7.5,,,,Kragg,0.5,,,
+Maypul,8.0,,,,Maypul,0.85,,,
+Mollo,7.5,,,,Mollo,1.0,,,
+Olympia,7.5,,,,Olympia,0.85,,,
+Orcane,7.5,,,,Orcane,0.8,,,
+Ori,8.0,,,,Ori,0.4,,,
+Pomme,7.5,,,,Pomme,0.85,,,
+Ranno,8.0,,,,Ranno,0.5,,,
+Shovel Knight,7.5,,,,Shovel Knight,1.0,,,
+Sylvanos,8.0,,,,Sylvanos,1.5,,,
+Wrastor,7.5,,,,Wrastor,0.4,,,
+Zetterburn,7.5,,,,Zetterburn,0.85,,,
+,,,,,,,,,
+Prat Land Time,,"Number of frames characters are unable to act after landing from prat/special/free fall.
+
+Prat land time for all characters is increased to 30 frames if they are standing on a Kragg pillar when it breaks.",,,Land Time,,"Default landing lag values for each character. 
+
+Each character will have unique landing lag values on each of their aerials, refer to the frame data doc for these.",,
+Absa,16.0,,,,Absa,4.0,,,
+Clairen,10.0,,,,Clairen,4.0,,,
+Elliana,20.0,,,,Elliana,6.0,,,
+Etalus,6.0,,,,Etalus,6.0,,,
+Forsburn,16.0,,,,Forsburn,4.0,,,
+Hodan,11.0,,,,Hodan,6.0,,,
+Kragg,11.0,,,,Kragg,6.0,,,
+Maypul,10.0,,,,Maypul,4.0,,,
+Mollo,10.0,,,,Mollo,4.0,,,
+Olympia,11.0,,,,Olympia,6.0,,,
+Orcane,9.0,,,,Orcane,4.0,,,
+Ori,10.0,,,,Ori,4.0,,,
+Pomme,16.0,,,,Pomme,4.0,,,
+Ranno,8.0,,,,Ranno,4.0,,,
+Shovel Knight,20.0,,,,Shovel Knight,4.0,,,
+Sylvanos,15.0,,,,Sylvanos,6.0,,,
+Wrastor,24.0,,,,Wrastor,4.0,,,
+Zetterburn,3.0,,,,Zetterburn,4.0,,,
+,,,,,,,,,
